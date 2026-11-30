@@ -2,7 +2,7 @@
 # Fitnesz és BMI Kalkulátor
 
 ## Hallgató
-ABNGJX - Berta Tibor
+ABNGJX-Berta Tibor
 
 ## leírás
 Grafikus asztali alkalmazás testtömegindex (BMI) számítására magyar besorolás szerint, valamint az alapanyagcsere (BMR) és a napi becsült kalóriaigény kiszámítására.
