@@ -14,5 +14,5 @@ Grafikus asztali alkalmazás testtömegindex (BMI) számítására magyar besoro
 - `bt_fitness` (saját modul): `bt_kaloria_szamitas`.
 
 ## Osztály(ok)
-- `BTFitnessKalkulator` (a `bt_fitness` modulban): a BMI-érték (`bmi_ertek`) és a magyar besorolás (`magyar_bmi_kategoria`) kiszámításáért felel.
-- `BTApp` (a `main.py` fájlban): a felhasználói felület felépítését és a `szamol` eseménykezelőt valósítja meg.
+- `BTFitnessKalkulator` (a `bt_fitness` modulban): a BMI-érték (`bmi_szamol`) és a magyar besorolás (`magyar_kategoria`) számítását végzi.
+- `BTApp` (a `main.py` fájlban): a felhasználói felületet és a `kiszamol` eseménykezelőt valósítja meg.
