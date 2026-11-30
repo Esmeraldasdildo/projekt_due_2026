@@ -9,7 +9,7 @@ from bt_fitness import BTFitnessKalkulator, bt_kaloria_szamitas
 class BTApp:
     def __init__(self, master):
         self.master = master
-        self.master.title("BT Fitnesz és BMI Kalkulátor")
+        self.master.title("Fitnesz és BMI Kalkulátor")
         self.master.geometry("460x430")
 
         self.aktivitasok = {
